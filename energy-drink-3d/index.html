@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOLT — Energy From Another World</title>
+  <meta name="description" content="VOLT Energy — a fully 3D scroll experience. From orbit, through the atmosphere, down into the grass." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/": "./vendor/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Loading screen -->
+  <div id="loader">
+    <div class="loader-logo">V<span class="bolt">⚡</span>LT</div>
+    <div class="loader-track"><div class="loader-fill"></div></div>
+    <div class="loader-sub">CHARGING…</div>
+  </div>
+
+  <!-- 3D scene -->
+  <canvas id="scene"></canvas>
+
+  <!-- Cinematic overlays -->
+  <div class="vignette"></div>
+  <div class="grain"></div>
+  <div id="flash"></div>
+
+  <!-- Scroll progress -->
+  <div class="progress"><div id="progressBar"></div></div>
+
+  <nav class="nav">
+    <div class="nav-logo">V<span class="bolt">⚡</span>LT</div>
+    <div class="nav-links">
+      <span>FLAVOR</span><span>ORBIT</span><span>EARTH</span>
+      <span class="nav-cta">BUY NOW</span>
+    </div>
+  </nav>
+
+  <main>
+    <section class="panel hero">
+      <div class="content center">
+        <p class="kicker reveal">200MG CAFFEINE · ZERO SUGAR · 100% VOLTAGE</p>
+        <h1 class="mega reveal">VOLT</h1>
+        <p class="tagline reveal">ENERGY FROM ANOTHER WORLD</p>
+      </div>
+      <div class="scroll-cue reveal">
+        <span>SCROLL TO IGNITE</span>
+        <div class="cue-line"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="content right">
+        <p class="kicker reveal">01 / ORBIT</p>
+        <h2 class="reveal">CHARGED<br />IN ORBIT</h2>
+        <p class="copy reveal">
+          Brewed 400&nbsp;km above the surface, where lightning is born.
+          Every can of VOLT is a capacitor of pure, weightless energy —
+          sealed in aerospace aluminum and dropped back to Earth.
+        </p>
+        <div class="stats reveal">
+          <div class="stat"><b>200mg</b><i>CAFFEINE</i></div>
+          <div class="stat"><b>0g</b><i>SUGAR</i></div>
+          <div class="stat"><b>9.8×</b><i>GRAVITY KICK</i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="content left">
+        <p class="kicker reveal">02 / FLAVOR</p>
+        <h2 class="reveal">TASTE<br />THE STORM</h2>
+        <p class="copy reveal">
+          Plasma citrus. Glacier mint. A static charge that starts at the
+          first sip and doesn't ground out until midnight.
+        </p>
+        <div class="cards reveal">
+          <div class="card"><span class="card-ico">⚡</span><b>PLASMA CITRUS</b><i>The original strike</i></div>
+          <div class="card"><span class="card-ico">❄</span><b>GLACIER MINT</b><i>Cold fusion</i></div>
+          <div class="card"><span class="card-ico">☄</span><b>METEOR BERRY</b><i>Impact flavor</i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel tall">
+      <div class="content center">
+        <p class="kicker reveal">03 / RE-ENTRY</p>
+        <h2 class="reveal">HOLD ON.<br />WE'RE GOING DOWN.</h2>
+        <p class="copy reveal">
+          Mach 25. Atmosphere ahead. This is the part where the can —
+          and you — come back to Earth.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="content left">
+        <p class="kicker reveal">04 / TOUCHDOWN</p>
+        <h2 class="reveal">DOWN<br />TO EARTH</h2>
+        <p class="copy reveal">
+          Skimming the blades at ground level. Real ingredients,
+          real fields, zero artificial anything. The energy of a
+          thunderstorm, rooted in the grass.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel cta-panel">
+      <div class="content center">
+        <h2 class="reveal">GRAB THE<br />ENERGY</h2>
+        <p class="copy reveal">Landed. Charged. Ice cold and waiting in the grass.</p>
+        <button class="cta reveal" type="button">⚡ GET VOLT</button>
+        <p class="fineprint reveal">VOLT ENERGY CO. — bottled lightning since 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
